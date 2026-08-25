@@ -20,14 +20,16 @@ only a small slice of it. Audited figures across all organisations I contribute 
 | | |
 | --- | ---: |
 | Repositories contributed to | **119** |
-| GitHub organisations | **7** |
-| Commits authored | **1,265** |
+| GitHub organisations | **6** |
+| Commits authored | **1,261** |
 | Product domains | **10** |
+| Certified software copyrights | **12** |
 | Contribution window | **Dec 2020 – Aug 2026** |
 
-<sub>Counted as repositories with at least one authored commit, pull request, or issue.
-GitHub's public contribution graph shows fewer, because it counts only commits on default
-branches — most of this work was merged from feature branches. Full breakdown on my
+<sub>Counted as repositories with at least one authored commit, pull request, or issue,
+across six organisations and one collaborator account. GitHub's public contribution graph
+shows fewer, because it counts only commits on default branches — most of this work was
+merged from feature branches. Full breakdown on my
 <a href="https://faizakailani.vercel.app">portfolio</a>.</sub>
 
 ---
@@ -58,7 +60,10 @@ and health status. Prepared for Scopus-indexed IEEE publication.
   on ESP32-CAM for IoT-Based Human and Vehicle Detection.*
   [DOI: 10.1109/ICODSE68111.2025.11351787](https://doi.org/10.1109/ICODSE68111.2025.11351787)
 - **TSSA 2026** — conference paper submitted: reinforcement learning for adaptive smart lighting.
-- **6 registered Indonesian software copyrights (HAKI).**
+- **12 certified Indonesian software copyrights (Hak Cipta)**, registered through Bandung
+  Institute of Technology — including CCTV-based traffic monitoring with vehicle detection,
+  the HIOTO smart-home platform, and GPS fleet monitoring.
+  [Verify in the public SIMIK ITB catalogue ↗](https://simik.itb.ac.id/katalog_kekayaan_intelektual?search=Faiza+Kailani+Kuswanto)
 
 Currently deepening **reinforcement learning** (offline RL, policy optimisation) and
 message-driven distributed systems. Seeking a fully funded master's programme abroad.
