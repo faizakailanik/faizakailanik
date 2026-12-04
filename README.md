@@ -3,10 +3,7 @@
 **Software Engineer & Team Lead** @ PT LSKK
 Bandung, Indonesia
 
-I build backend-heavy full-stack systems — NestJS, TypeScript, PostgreSQL/MongoDB, Go —
-from government-scale platforms to computer-vision research pipelines. Final-semester
-Informatics Engineering (GPA 3.92), with a thesis on **Q-learning for adaptive smart
-lighting control**.
+I build backend-heavy full-stack systems (NestJS, TypeScript, PostgreSQL/MongoDB, Go), from government-scale platforms to computer-vision research pipelines. I hold a bachelor's degree in Informatics Engineering (GPA 3.92), and my thesis was on **Q-learning for adaptive smart lighting control**.
 
 🔗 [Portfolio](https://faizakailani.vercel.app) · [LinkedIn](https://linkedin.com/in/faizakailani) · faizakailanik@gmail.com
 
