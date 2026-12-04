@@ -1,6 +1,6 @@
 # Hi, I'm Faiza 👋
 
-**Lead Developer** @ PT LSKK · **Researcher** @ PUSTEKHAN ITB
+**Software Engineer & Team Lead** @ PT LSKK
 Bandung, Indonesia
 
 I build backend-heavy full-stack systems — NestJS, TypeScript, PostgreSQL/MongoDB, Go —
